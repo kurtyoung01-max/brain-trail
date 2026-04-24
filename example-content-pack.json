@@ -1,0 +1,155 @@
+{
+  "id": "te-araroa-prep-v1",
+  "title": "Te Araroa Trail Prep",
+  "category": "Te Araroa Prep",
+  "version": "1.0.0",
+  "description": "Navigation, gear, fitness, and mindset for New Zealand's 3,000 km long trail.",
+  "sourceAttribution": {
+    "title": "Te Araroa Trail Prep — Original Content",
+    "author": "Brain Trail",
+    "type": "original",
+    "notes": "All content is original. Navigation facts are based on publicly available information."
+  },
+  "lessons": [
+    {
+      "id": "ta-map-reading",
+      "title": "Reading a Topographic Map",
+      "category": "Te Araroa Prep",
+      "summary": "Understand contour lines, grid references, and terrain features before you're on trail.",
+      "estimatedMinutes": 7,
+      "difficulty": "Beginner",
+      "xpReward": 35,
+      "tags": ["navigation", "topography", "maps", "hiking"],
+      "reflectionPrompt": "Think of a hike where you got confused about the terrain. How would a topo map have helped?",
+      "sourceAttribution": {
+        "title": "Topographic Map Reading — Original content",
+        "author": "Brain Trail",
+        "type": "original"
+      },
+      "cards": [
+        {
+          "id": "ta-map-hook",
+          "type": "hook",
+          "title": "A topo map can save your life. Most people never learn to read one.",
+          "body": "Contour lines, grid references, and terrain features are the language of the land. Once you can read them, the trail speaks to you.",
+          "icon": "🗺️"
+        },
+        {
+          "id": "ta-map-visual",
+          "type": "visual",
+          "title": "How Contour Lines Work",
+          "visualSteps": [
+            { "step": 1, "label": "Contour lines", "description": "Each line represents a fixed elevation — on NZ topo maps, usually 20 metres apart.", "icon": "〰️" },
+            { "step": 2, "label": "Close lines = steep", "description": "Lines packed closely together mean a steep slope. Widely spaced lines = gentle gradient.", "icon": "⛰️" },
+            { "step": 3, "label": "Concentric circles = summit", "description": "Rings that close in on themselves indicate a hilltop or peak.", "icon": "🎯" },
+            { "step": 4, "label": "V-shapes = valleys", "description": "Contours forming a V pointing uphill indicate a gully or stream valley.", "icon": "🏞️" }
+          ]
+        },
+        {
+          "id": "ta-map-takeaway",
+          "type": "takeaway",
+          "title": "The Golden Rule",
+          "body": "Always orient your map to match the terrain around you before making a navigation decision. Map in one hand, compass in the other, landmarks in front of you.",
+          "icon": "🧭"
+        },
+        {
+          "id": "ta-map-quiz",
+          "type": "quiz",
+          "quiz": {
+            "id": "q-ta-map-1",
+            "question": "On a topographic map, what do closely packed contour lines indicate?",
+            "options": [
+              { "id": "a", "text": "A gentle, walkable slope" },
+              { "id": "b", "text": "A steep gradient" },
+              { "id": "c", "text": "A river or stream" },
+              { "id": "d", "text": "A summit plateau" }
+            ],
+            "correctOptionId": "b",
+            "explanation": "Contour lines close together mean the elevation is changing rapidly over a short horizontal distance — i.e. a steep slope."
+          }
+        },
+        {
+          "id": "ta-map-flashcard",
+          "type": "flashcard",
+          "flashcard": {
+            "id": "fc-ta-topo",
+            "front": "What do closely spaced contour lines indicate on a topographic map?",
+            "back": "A steep gradient. The closer the lines, the more rapidly elevation changes — the steeper the terrain.",
+            "category": "Te Araroa Prep",
+            "tags": ["navigation", "topo"]
+          }
+        },
+        {
+          "id": "ta-map-reflection",
+          "type": "reflection",
+          "reflectionPrompt": "Think of a hike where you got confused about terrain. How would a topo map have helped?"
+        },
+        {
+          "id": "ta-map-completion",
+          "type": "completion",
+          "title": "Trail ready.",
+          "body": "You can now read the landscape before you're in it.",
+          "xpEarned": 35
+        }
+      ],
+      "quiz": {
+        "id": "q-ta-map-1",
+        "question": "What do closely packed contour lines indicate?",
+        "options": [
+          { "id": "a", "text": "Gentle slope" },
+          { "id": "b", "text": "Steep gradient" },
+          { "id": "c", "text": "River" },
+          { "id": "d", "text": "Summit plateau" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Close contour lines = steep terrain. The lines represent equal elevation intervals.",
+        "category": "Te Araroa Prep"
+      },
+      "flashcards": [
+        {
+          "id": "fc-ta-topo",
+          "front": "What do closely spaced contour lines mean?",
+          "back": "Steep gradient. Elevation changing rapidly over short horizontal distance.",
+          "category": "Te Araroa Prep",
+          "tags": ["navigation"]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "ta-v-01",
+      "word": "Bushwhacking",
+      "definition": "Hiking through dense bush with no trail, often using a map and compass to navigate.",
+      "example": "The last section required bushwhacking through thick fern before rejoining the track.",
+      "memoryHook": "Bush + whacking = hitting through the bush. No trail, just you and the vegetation.",
+      "difficulty": "Beginner",
+      "category": "Te Araroa Prep"
+    },
+    {
+      "id": "ta-v-02",
+      "word": "Bearing",
+      "definition": "A compass direction measured in degrees from 0° (North) to 360°.",
+      "example": "She took a bearing of 270° and walked west toward the hut.",
+      "memoryHook": "Bearing = the direction you're bearing toward. Compass gives you the number.",
+      "difficulty": "Intermediate",
+      "category": "Te Araroa Prep"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "ta-fc-01",
+      "front": "What is the Leave No Trace principle on Te Araroa?",
+      "back": "Pack out all waste, stay on formed tracks, camp in designated spots, avoid damaging vegetation, and respect wildlife and other hikers.",
+      "category": "Te Araroa Prep",
+      "tags": ["lnt", "ethics", "environment"]
+    },
+    {
+      "id": "ta-fc-02",
+      "front": "What does PLB stand for and why is it essential on Te Araroa?",
+      "back": "Personal Locator Beacon. It sends a distress signal to rescue services via satellite in an emergency — essential in remote sections with no cell coverage.",
+      "category": "Te Araroa Prep",
+      "tags": ["safety", "gear", "emergency"]
+    }
+  ]
+}
