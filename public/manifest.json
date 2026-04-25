@@ -1,0 +1,19 @@
+{
+  "name": "Brain Trail",
+  "short_name": "Brain Trail",
+  "description": "An offline-first microlearning app for daily memory, knowledge, and vocabulary practice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f1020",
+  "theme_color": "#18112f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
