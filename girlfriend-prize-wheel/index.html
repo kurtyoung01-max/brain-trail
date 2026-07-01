@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#ff6fa5" />
+<meta name="description" content="A cute, playful monthly prize wheel." />
+<title>Girlfriend Prize Wheel</title>
+
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Prize Wheel" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- floating decorative hearts/sparkles, purely cosmetic -->
+<div class="bg-decor" aria-hidden="true">
+  <span class="floaty heart">💗</span>
+  <span class="floaty sparkle">✨</span>
+  <span class="floaty heart heart-2">💕</span>
+  <span class="floaty sparkle sparkle-2">✨</span>
+  <span class="floaty heart heart-3">💖</span>
+</div>
+
+<div class="app">
+
+  <!-- ===== Header ===== -->
+  <header class="app-header">
+    <h1 id="appTitle" class="app-title">
+      <span class="title-emoji">🎡</span> Girlfriend Prize Wheel <span class="title-emoji">💖</span>
+    </h1>
+    <p class="app-subtitle">One spin a month. Zero complaints.</p>
+  </header>
+
+  <!-- ===== Main stage ===== -->
+  <main class="stage">
+
+    <!-- Wheel -->
+    <div class="wheel-stage" id="wheelStage">
+      <div class="pointer" aria-hidden="true">▼</div>
+      <div class="wheel-glow"></div>
+      <canvas id="wheelCanvas" width="600" height="600"></canvas>
+      <div class="wheel-hub">💘</div>
+    </div>
+
+    <!-- Throw zone with draggable character -->
+    <div class="throw-zone" id="throwZone">
+      <div class="throw-hint" id="throwHint">👉 Drag me &amp; let go to throw at the wheel!</div>
+      <div class="character" id="character">
+        <div class="char-face">😺</div>
+      </div>
+    </div>
+
+    <!-- Locked panel, shown when this month's spin is used -->
+    <section class="locked-panel hidden" id="lockedPanel">
+      <div class="locked-card">
+        <p class="locked-title">🔒 Nice try, prize goblin.</p>
+        <p class="locked-sub">Come back next month.</p>
+        <div class="locked-last">
+          <p class="locked-label">Last prize won:</p>
+          <p class="locked-prize" id="lockedPrizeName">—</p>
+        </div>
+        <p class="locked-next">Next spin unlocks: <span id="lockedNextDate">—</span></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="app-footer" id="appFooter">
+    <button class="history-btn" id="historyBtn" type="button">📜 History</button>
+    <span class="footer-heart" id="footerHeart" title=" ">🤍</span>
+    <span class="footer-note">made with love, spun with luck</span>
+  </footer>
+
+</div>
+
+<!-- ===== Confetti canvas overlay ===== -->
+<canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+<!-- ===== Prize ticket overlay ===== -->
+<div class="ticket-overlay hidden" id="ticketOverlay">
+  <div class="ticket" id="ticket">
+    <div class="ticket-notch left"></div>
+    <div class="ticket-notch right"></div>
+    <p class="ticket-kicker">🎉 YOU HAVE WON 🎉</p>
+    <h2 class="ticket-prize" id="ticketPrizeName">Prize Name</h2>
+    <p class="ticket-line" id="ticketFunnyLine">Funny line goes here.</p>
+    <button class="claim-btn" id="claimBtn" type="button">Claim Ticket 💌</button>
+  </div>
+</div>
+
+<!-- ===== History overlay ===== -->
+<div class="history-overlay hidden" id="historyOverlay">
+  <div class="history-card">
+    <button class="close-btn" id="closeHistoryBtn" type="button" aria-label="Close history">✕</button>
+    <h2 class="history-title">📜 Prize History</h2>
+    <ul class="history-list" id="historyList"></ul>
+    <p class="history-empty hidden" id="historyEmpty">No prizes won yet. Go spin!</p>
+  </div>
+</div>
+
+<!-- ===== Admin password overlay (hidden, reached by tapping the title 5x) ===== -->
+<div class="admin-overlay hidden" id="adminOverlay">
+  <div class="admin-card">
+    <button class="close-btn" id="closeAdminBtn" type="button" aria-label="Close">✕</button>
+    <h2 class="admin-title">🔧 Admin Access</h2>
+    <p class="admin-sub">This area is for testing only.</p>
+    <input type="password" id="adminPasswordInput" class="admin-input" placeholder="Enter password" autocomplete="off" />
+    <button class="admin-submit" id="adminSubmitBtn" type="button">Unlock</button>
+    <p class="admin-error hidden" id="adminError">Wrong password, try again.</p>
+  </div>
+</div>
+
+<!-- ===== Admin test panel (hidden unless test mode is active) ===== -->
+<div class="test-panel hidden" id="testPanel">
+  <p class="test-panel-title">🧪 TEST MODE ACTIVE</p>
+  <div class="test-panel-btns">
+    <button id="resetSpinBtn" type="button">Reset monthly spin</button>
+    <button id="forceSpinBtn" type="button">Force spin available</button>
+    <button id="exitTestBtn" type="button">Exit test mode</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
